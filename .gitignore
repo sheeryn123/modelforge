@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Node
+node_modules/
+frontend/build/
+frontend/dist/
+.next/
+
+# Docker
+docker-compose.override.yml
+
+# Model artifacts
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.joblib
+*.h5
+*.savedmodel/
+
+# Data
+*.csv
+*.parquet
+*.arrow
+data/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MinIO data
+minio_data/
+
+# PostgreSQL data
+postgres_data/
+
+# Redis data
+redis_data/
+
+# Alembic
+alembic/versions/__pycache__/
